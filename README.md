@@ -224,15 +224,9 @@ EPR-2 Protocol · QaaS Blockchain
 
 ## Donations
 
-If this project is useful to you, consider supporting its development with Bitcoin:
+If this project is useful to you, consider supporting its development with Bitcoin (voluntary coffee donations):
 
-**Bitcoin (Native SegWit · Bech32m)**
-
-```
-bc1par0jrcht3ahefa0puftt8mpfk9y4aqltvlhttp3fs44cpxh3hqxsrkfdhr
-```
-
-> Send only **BTC** via the **Bitcoin network** to the address above.
+https://babayagga-bite.github.io/cafe-hacker-donativos/
 
 ---
 
